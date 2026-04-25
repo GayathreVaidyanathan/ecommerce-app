@@ -1,0 +1,9 @@
+# Create .gitignore
+@"
+node_modules/
+.env
+dist/
+venv/
+__pycache__/
+*.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
